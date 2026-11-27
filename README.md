@@ -1,30 +1,30 @@
-# Mini Gerador de Códigos
+# Mini Gerador de Códigos em C
 
-Experimento acadêmico de geração automatizada de códigos.
+Reconstrução de portfólio com assistência de IA, baseada no conceito anterior de geração automática de códigos. A regra de identificadores sequenciais é uma escolha desta implementação, não uma recuperação do algoritmo original.
 
-> **Status:** Documentação inicial; implementação não recuperada.
+## Funcionalidades
 
-## Objetivo
+Gera identificadores com prefixo, início, quantidade e largura configuráveis. Valida os parâmetros e impede que a sequência ultrapasse a largura solicitada. Não gera senhas, chaves criptográficas ou códigos de autenticação.
 
-Experimento acadêmico de geração automatizada de códigos.
+## Compilação e execução
 
-## Tecnologias / conceitos
+```bash
+gcc -std=c11 -Wall -Wextra -Werror src/main.c -o gerador
+./gerador LAB 7 3 4
+```
 
-C.
+Saída esperada:
 
-## Escopo registrado
+```text
+LAB-0007
+LAB-0008
+LAB-0009
+```
 
-- Geração de códigos conforme regras do projeto.
-- interação com usuário.
+## Testes
 
-## Estado da implementação
+```bash
+python -m unittest discover -s tests -v
+```
 
-Esta documentação registra o escopo conhecido do projeto. O código original não está incluído; os recursos descritos não foram verificados nesta preparação. Não há comandos de instalação ou execução confirmados.
-
-## Próximos passos
-
-Código original e exemplos de entrada e saída.
-
-## Créditos e publicação
-
-Projeto de estudo ou portfólio. Confirmar autoria, contribuições de colegas, permissões de dados e licença antes de publicação pública.
+Requer Python 3 e GCC. Os testes foram preparados, mas a compilação e a execução ainda não foram verificadas nesta sessão.
