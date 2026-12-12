@@ -1,6 +1,5 @@
-# Pendências — Mini Gerador de Códigos
+# Status do projeto
 
-- [ ] Código original e exemplos de entrada e saída.
-- [ ] Confirmar autoria e autorização para publicar.
-- [ ] Revisar dados, credenciais e licença.
-- [ ] Validar execução e exemplos antes de declarar o projeto concluído.
+O código de portfólio é uma reconstrução didática. Compilou com GCC e passou em quatro testes de sequência e validação. O código acadêmico original não faz parte do repositório.
+
+Para evoluir: validar compilação e execução no Windows nativo.
