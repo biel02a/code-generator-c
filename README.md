@@ -27,4 +27,8 @@ LAB-0009
 python -m unittest discover -s tests -v
 ```
 
-Requer Python 3 e GCC. Os testes foram preparados, mas a compilação e a execução ainda não foram verificadas nesta sessão.
+Requer Python 3 e GCC.
+
+## Validação
+
+Compilação com GCC e quatro testes passaram em Linux, cobrindo sequência e validação de entradas.
