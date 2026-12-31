@@ -21,6 +21,24 @@ LAB-0008
 LAB-0009
 ```
 
+## Parâmetros
+
+A ordem é `PREFIXO INICIO QUANTIDADE LARGURA`.
+
+| Parâmetro | Valores aceitos |
+| --- | --- |
+| `PREFIXO` | De 1 a 20 caracteres: letras sem acento, números ou hífen |
+| `INICIO` | De 0 a 999999999 |
+| `QUANTIDADE` | De 1 a 10000 |
+| `LARGURA` | De 1 a 9 dígitos |
+
+Se a sequência não couber na largura, o programa avisa e não gera nenhum código.
+
+## Estrutura
+
+- `src/main.c`: validação dos parâmetros e geração da sequência.
+- `tests/test_generator.py`: compila o programa e testa as entradas.
+
 ## Testes
 
 ```bash

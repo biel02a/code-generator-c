@@ -15,3 +15,6 @@ Thumbs.db
 *.o
 *.out
 build/
+
+# Gerados pelos comandos do README
+/gerador
